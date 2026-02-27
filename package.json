@@ -1,0 +1,50 @@
+{
+  "name": "ccerts-test-automation",
+  "version": "1.0.0",
+  "description": "CCERTS Application Test Automation using Playwright with TypeScript and Cucumber",
+  "main": "index.js",
+  "scripts": {
+    "test": "BROWSER=chromium cucumber-js --parallel 1",
+    "test:headed": "BROWSER=chromium cucumber-js --parallel 1 --headed",
+    "test:firefox": "BROWSER=firefox cucumber-js --parallel 1",
+    "test:debug": "cucumber-js --debug",
+    "test:report": "cucumber-js && allure serve reports/allure-results",
+    "test:smoke": "BROWSER=chromium cucumber-js --parallel 1 --tags '@Smoke'",
+    "test:login": "BROWSER=chromium cucumber-js --parallel 1 --tags '@Login'",
+    "test:forgot-password": "BROWSER=chromium cucumber-js --parallel 1 --tags '@ForgotPassword'",
+    "test:member-search": "BROWSER=chromium cucumber-js --parallel 1 --tags '@MemberSearch'",
+    "report:open": "open reports/cucumber-report.html",
+    "report:serve": "npx http-server reports -p 8080 -o",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "install:browsers": "npx playwright install",
+    "pretest": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "cucumber",
+    "bdd",
+    "test-automation",
+    "ccerts"
+  ],
+  "author": "Test Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.1",
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.8.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "allure-cucumberjs": "^2.6.0",
+    "eslint": "^8.50.0",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "prettier": "^3.0.3",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}

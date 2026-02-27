@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Test reports
+reports/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+cucumber-report.html
+cucumber-report.json
+junit-results.xml
+
+# Screenshots and videos
+screenshots/
+videos/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+debug_*.js
+test_output*.log
+validate_debug.log
+
+# Environment variables
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/.DS_Store
